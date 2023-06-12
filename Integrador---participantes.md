@@ -4,31 +4,41 @@
 Integrantes del proyecto:
 
 Aricoma Delfina
-https://github.com/DelfinaDAM
+[Perfil de GitHub](https://github.com/DelfinaDAM)
+mail: delrcmmamani@gmail.com
 
 Arévalo, Carla Elizabeth
-https://github.com/CarlaArevalo
+[Perfil de GitHub](https://github.com/CarlaArevalo)
+mail: arevalocarlaelizabeth@gmail.com
 
 Abba, Francisco Tomas
-https://github.com/franabba
+[Perfil de GitHub](https://github.com/franabba)
+mail: franabbba043@gmail.com
 
 Cos, Mariana
-https://github.com/cosmarian
+[Perfil de GitHub](https://github.com/cosmarian)
+mail: cosmarian@gmail.com
 
 Félix Antonio Figueroa
-https://github.com/fafigueroa 
+[Perfil de GitHub](https://github.com/fafigueroa )
+mail: netfaf@gmail.com
 
 Sebastian Fernandez
-https://github.com/SebastianFernandezPensa 
+[Perfil de GitHub](https://github.com/SebastianFernandezPensa )
+mail: sebastianfernandez772@gmail.com
 
 Tomás Ardiles Colacci
-https://github.com/Tomas-Ardiles-Colacci
+[Perfil de GitHub](https://github.com/Tomas-Ardiles-Colacci)
+mail: tomascolacci@gmail.com
 
 Laura Patricia Cruz
-https://github.com/LauraPatriciaCruz
+[Perfil de GitHub](https://github.com/LauraPatriciaCruz)
+mail: lalicruguer1@gmail.com
 
 Fabiola Jeanette Benitez Armoa
-https://github.com/JeaneBeAr
+[Perfil de GitHub](https://github.com/JeaneBeAr)
+mail: Jeanette.armoa@gmail.com
 
 Marisol Grade
-https://github.com/margrade
+[Perfil de GitHub](https://github.com/margrade)
+mail: marisolgrade@gmail.com
