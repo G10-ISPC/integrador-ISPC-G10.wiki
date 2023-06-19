@@ -1,6 +1,6 @@
 <h1>Flujo y reuniones de trabajo: </h1>
 
-**19/06:** desde las 17:30 a las 18:40hs.
+**19/06:** desde las 17:30 a las 19:35hs.
 <br>
 Reunión con asistencia de los 10 participantes. Se trabajó en conjunto sobre: DER, Base de datos y configuraciones de Git y GitHub sobre el flujo de trabajo.
 <br>
