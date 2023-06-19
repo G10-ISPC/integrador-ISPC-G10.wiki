@@ -3,42 +3,43 @@
 
 ### Integrantes del proyecto:
 
-**Aricoma Delfina**
-[Perfil de GitHub](https://github.com/DelfinaDAM)
-mail: delrcmmamani@gmail.com
+<ul>
 
-**Arévalo Carla Elizabeth**
-[Perfil de GitHub](https://github.com/CarlaArevalo)
-mail: arevalocarlaelizabeth@gmail.com
+<li>**Aricoma Delfina**<br>[Perfil de GitHub](https://github.com/DelfinaDAM) <br> mail: delrcmmamani@gmail.com </li>
 
-**Abba Francisco Tomas**
+<li>**Arévalo Carla Elizabeth** <br>[Perfil de GitHub](https://github.com/CarlaArevalo)
+mail: arevalocarlaelizabeth@gmail.com</li>
+
+<li>**Abba Francisco Tomas**
 [Perfil de GitHub](https://github.com/franabba)
-mail: franabbba043@gmail.com
+mail: franabbba043@gmail.com</li>
 
-**Cos Mariana**
+<li>**Cos Mariana**
 [Perfil de GitHub](https://github.com/cosmarian)
-mail: cosmarian@gmail.com
+mail: cosmarian@gmail.com</li>
 
-**Félix Antonio Figueroa**
+<li>**Félix Antonio Figueroa**
 [Perfil de GitHub](https://github.com/fafigueroa )
-mail: netfaf@gmail.com
+mail: netfaf@gmail.com</li>
 
-**Sebastian Fernandez**
+<li>**Sebastian Fernandez**
 [Perfil de GitHub](https://github.com/SebastianFernandezPensa )
-mail: sebastianfernandez772@gmail.com
+mail: sebastianfernandez772@gmail.com</li>
 
-**Tomás Ardiles Colacci**
+<li>**Tomás Ardiles Colacci**
 [Perfil de GitHub](https://github.com/Tomas-Ardiles-Colacci)
-mail: tomascolacci@gmail.com
+mail: tomascolacci@gmail.com</li>
 
-**Laura Patricia Cruz**
+<li>**Laura Patricia Cruz**
 [Perfil de GitHub](https://github.com/LauraPatriciaCruz)
-mail: lalicruguer1@gmail.com
+mail: lalicruguer1@gmail.com</li>
 
-**Fabiola Jeanette Benitez Armoa**
+<li>**Fabiola Jeanette Benitez Armoa**
 [Perfil de GitHub](https://github.com/JeaneBeAr)
-mail: Jeanette.armoa@gmail.com
+mail: Jeanette.armoa@gmail.com</li>
 
-**Marisol Belén Grade**
+<li>**Marisol Belén Grade**
 [Perfil de GitHub](https://github.com/margrade)
-mail: marisolgrade@gmail.com
+mail: marisolgrade@gmail.com</li>
+
+</ul>
