@@ -5,13 +5,13 @@
 
 <ul>
 
-<li> Aricoma Delfina [Perfil de GitHub](https://github.com/DelfinaDAM) mail: delrcmmamani@gmail.com </li>
+<li> Aricoma Delfina <a href="https://github.com/DelfinaDAM">Perfil de GitHub</a>
+mail: delrcmmamani@gmail.com </li>
 
-<li> Arévalo Carla Elizabeth [Perfil de GitHub](https://github.com/CarlaArevalo)
+<li> Arévalo Carla Elizabeth <a href="https://github.com/CarlaArevalo">Perfil de GitHub</a>
 mail: arevalocarlaelizabeth@gmail.com </li>
 
-<li> Abba Francisco Tomas
-[Perfil de GitHub](https://github.com/franabba)
+<li> Abba Francisco Tomas <a href="https://github.com/franabba">Perfil de GitHub</a>
 mail: franabbba043@gmail.com </li>
 
 <li> Cos Mariana
