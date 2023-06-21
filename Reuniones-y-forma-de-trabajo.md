@@ -27,7 +27,7 @@ Tareas a realizarse:
 Crud, completado y pusheado a rama desarrollo.
 </li>
 <li> 
-DER
+Diagrama de Entidad Relación
 </li>
 <li> 
 Completar el excel y subirlo en formato PDF.
