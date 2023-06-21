@@ -1,10 +1,40 @@
 <h1>Flujo y reuniones de trabajo: </h1>
 
-**19/06:** desde las 17:30 a las 19:35hs.
+<p> <b>19/06:<b> desde las 17:30 a las 19:35hs.
 <br>
 Reunión con asistencia de los 10 participantes. Se trabajó en conjunto sobre: DER, Base de datos y configuraciones de Git y GitHub sobre el flujo de trabajo.
 <br>
 Se completó el cuadro de excel con la información, se revisó el diagrama y analizamos la base de datos. Búsqueda de información extra para resolver el trabajo y división de tareas.
+<p>
+
+<p> <b>20/06:<b> Reunión a las 17:30
+Tareas a realizarse: 
+<ul>
+<li> 
+Crear Base de Datos del trabajo integrador
+</li>
+<li> 
+Crear ramas, desarrollo y rama personal de trabajo de cada colaborador.
+</li>
+<li> 
+Iniciar el CRUD en Python </li>
+</ul> </p>
+
+<p> <b>21/06:<b> Reunión a las 
+Tareas a realizarse: 
+<ul>
+<li> 
+Crud, completado y pusheado a rama desarrollo.
+</li>
+<li> 
+DER
+</li>
+<li> 
+Completar el excel y subirlo en formato PDF.
+</li>
+</ul> </p>
+
+
 
 
 
