@@ -20,7 +20,7 @@ Crear ramas, desarrollo y rama personal de trabajo de cada colaborador.
 Iniciar el CRUD en Python </li>
 </ul> </p>
 
-<p> <b>21/06:</b> Reunión a las 
+<p> <b>21/06:</b> 
 Tareas a realizarse: 
 <ul>
 <li> 
@@ -34,6 +34,15 @@ Completar el excel y subirlo en formato PDF.
 </li>
 </ul> </p>
 
+<p> <b>21/06:</b> Reunión desde las 19:00 hs hasta las 20:43hs
+<ul>
+<li> 
+División y asignación de tareas</li>
+<li> 
+Se agregaron issues en GitHub con la asignación correspondiente</li>
+<li> 
+Verificación del funcionamiento de la base de datos</li>
+</ul> </p>
 
 
 
