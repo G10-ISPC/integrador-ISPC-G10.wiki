@@ -44,8 +44,17 @@ Se agregaron issues en GitHub con la asignación correspondiente</li>
 Verificación del funcionamiento de la base de datos</li>
 </ul> </p>
 
-
-
+<p> <b>21/06:</b> Reunión desde las 18:34 hs hasta las 20:05hs
+<ul>
+<li> 
+Prueba de la función "agregar mensaje de salida"</li>
+<li> 
+Prueba de la función "buscar por palabra clave"</li>
+<li> 
+Agregado de espacios en el código Python</li>
+<li> 
+Confección del README</li>
+</ul> </p>
 
 
 
