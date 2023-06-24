@@ -56,6 +56,14 @@ Agregado de espacios en el código Python</li>
 Confección del README</li>
 </ul> </p>
 
+<p> <b>23/06:</b> 
+Últimos detalles en el código, revisión de datos.
+<br>
+Reunión final para fusionar cambios en la rama main: 
+<br>
+Tuvimos inconvenientes para fusionar la rama desarrollo con main por un error en el archivo Python. Se solucionó este error, se generó el commit y se realizó el merge a la rama principal.
+
+</p>
 
 
 
